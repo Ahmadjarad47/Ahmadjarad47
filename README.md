@@ -21,6 +21,8 @@ Freelance developer since 2022. I deliver production web platforms end to end: r
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 
 **Architecture:** Clean Architecture · DDD · CQRS · Modular Monolith · Microservices
 **Real-time & messaging:** SignalR · gRPC · RabbitMQ
@@ -36,6 +38,20 @@ Freelance developer since 2022. I deliver production web platforms end to end: r
 | [AOM Engineering](https://aom-engineering.de) | Full-Stack Developer | DDD-based corporate platform with Redis performance work and hardened deployment |
 
 ## 💼 Recent Work (2026)
+
+### ⭐ BydShare: Phone-to-Car Screen Mirroring · Creator
+**Open source** · [bydShare](https://github.com/Ahmadjarad47/bydShare) · [v0.1.0 release (APKs)](https://github.com/Ahmadjarad47/bydShare/releases/tag/v0.1.0) · MIT
+
+**The idea.** Car head units such as BYD DiLink run Android, but their built-in browser is slow and mirroring apps lag. BydShare streams the phone's screen (maps, YouTube, anything) to the car screen over the phone's own hotspot, **with sound and touch control from the car screen**, using a scrcpy-style design: hardware encoding on the phone, hardware decoding on the screen, one low-latency TCP link.
+
+| Area | What I built |
+|---|---|
+| 📱 **Phone app** (.NET MAUI) | MediaProjection → hardware H.264/HEVC encoder, adaptive bitrate, rotation handling, audio capture, touch and keys injected through an accessibility service, auto-connect (gateway, NSD), Quick Settings tile. |
+| 🚗 **Screen app** (.NET MAUI, Android 5+) | Hardware decoding to a SurfaceView, low-latency audio, touch mapping, auto-reconnect, start at boot. |
+| 🌐 **Web receivers** | Served by the phone itself: an Angular 22 + Material app (WebCodecs over HTTPS) and a lightweight ES5 page that old car browsers fall back to automatically. |
+| 🔁 **Reliability** | Custom binary protocol shared by C# and TypeScript (byte-identical test vectors), session arbitration with a "show here" takeover, adaptive display mode. |
+
+- **Quality:** 720 automated tests (xUnit + Vitest); tested on a real phone at about 30 fps with ~50 ms of playback buffer.
 
 ### ⭐ IPM: Internal Project Management Platform · Full-Stack Developer
 **Open source** · [ipm-backend](https://github.com/Ahmadjarad47/ipm-backend) (.NET 10) · [ipm-web](https://github.com/Ahmadjarad47/ipm-web) (Angular 22) · MIT
@@ -86,6 +102,7 @@ Designed and deployed a working prototype across **two VPS servers** with region
 
 | Repository | Description |
 |---|---|
+| ⭐ [bydShare](https://github.com/Ahmadjarad47/bydShare) | **BydShare:** mirror an Android phone to a BYD DiLink (or any Android / browser) car screen over the hotspot, with low-latency hardware video, audio and touch control. .NET MAUI, Angular 22, 720 tests, APKs in [Releases](https://github.com/Ahmadjarad47/bydShare/releases) |
 | [algobytes-architecture](https://github.com/Ahmadjarad47/algobytes-architecture) | .NET + Angular starter: auth/OTP, RBAC + ABAC policies, dynamic custom fields, audit logs, health probes |
 | ⭐ [ipm-backend](https://github.com/Ahmadjarad47/ipm-backend) | **IPM API:** self-hosted project-management platform with configurable workflows, a hierarchical approvals engine, dynamic permissions, Git integration and a tamper-evident audit log. .NET 10, CQRS, PostgreSQL, Redis, SignalR, 130+ endpoints, 400+ tests |
 | ⭐ [itqan-backend](https://github.com/Ahmadjarad47/itqan-backend) | **Itqan API:** manufacturing planning platform covering BOM tree, live cost roll-up, make-or-buy (MCDM), 10-stage procurement, production routing, warehouses with FIFO costing, and tasks. .NET 10, CQRS, PostgreSQL, Redis |
