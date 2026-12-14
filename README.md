@@ -5,7 +5,7 @@
 
 I build Arabic-first platforms end to end: the written spec, the architecture, the .NET API, the Angular client, real-time features, security, tests and the deployment. Today I'm building **Itqan** and **IPM** with **Raad**, two of the company's products that are also open source, and I deliver client systems for companies in Syria and the Gulf.
 
-📄 [**Download my CV**](docs/Ahmad_Jarad_CV.pdf) · 💼 [**Software Portfolio**](docs/Ahmad_Jarad_Portfolio.pdf) · ▶️ [YouTube: Algorithm Bytes](https://youtube.com/@algorithmbytes) · ✉️ [ahmad222jarad@gmail.com](mailto:ahmad222jarad@gmail.com)
+🌐 [**Interactive portfolio: walk through the real screens**](https://ahmadjarad47.github.io) · 📄 [**Download my CV**](docs/Ahmad_Jarad_CV.pdf) · 💼 [**Software Portfolio (PDF)**](docs/Ahmad_Jarad_Portfolio.pdf) · ▶️ [YouTube: Algorithm Bytes](https://youtube.com/@algorithmbytes) · ✉️ [ahmad222jarad@gmail.com](mailto:ahmad222jarad@gmail.com)
 
 ## 📊 In numbers (2026)
 
